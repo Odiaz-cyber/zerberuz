@@ -45,6 +45,7 @@
     href="index.html"
     class="active"
     data-text="Inicio"
+    data-i18n="nav.home"
     aria-current="page"
   >
     Inicio
@@ -53,13 +54,39 @@
   <a
     href="writeups.html"
     data-text="Writeups"
+    data-i18n="nav.writeups"
   >
     Writeups
   </a>
 
   <a
+    href="research.html"
+    data-text="Research"
+    data-i18n="nav.research"
+  >
+    Research
+  </a>
+
+  <a
+    href="projects.html"
+    data-text="Projects"
+    data-i18n="nav.projects"
+  >
+    Projects
+  </a>
+
+  <a
+    href="ai-automation.html"
+    data-text="AI & Automation"
+    data-i18n="nav.ai"
+  >
+    AI & Automation
+  </a>
+
+  <a
     href="about.html"
     data-text="whoami"
+    data-i18n="nav.whoami"
   >
     whoami
   </a>
@@ -67,9 +94,15 @@
   <a
     href="zerovault.html"
     data-text="zerovault"
+    data-i18n="nav.zerovault"
   >
     ZeroVault
   </a>
+
+  <div class="language-switcher" aria-label="Language">
+    <button type="button" data-language="es" aria-pressed="false">ES</button>
+    <button type="button" data-language="en" aria-pressed="false">EN</button>
+  </div>
 
 </nav>
 
@@ -85,11 +118,11 @@
     security · hacking · ctf
   </p>
 
-  <h2>
+  <h2 data-i18n="home.hero">
     Aprender. Romper. Entender.
   </h2>
 
-  <p>
+  <p data-i18n="home.intro">
     Soy zerberuz. Este es mi espacio para documentar lo que voy
     aprendiendo sobre seguridad informática, hacking y CTFs.
   </p>
@@ -100,15 +133,15 @@
 <!-- About -->
 <section class="card">
 
-  <h2>Sobre este sitio</h2>
+  <h2 data-i18n="home.about.title">Sobre este sitio</h2>
 
-  <p>
+  <p data-i18n="home.about.1">
     Aquí documento máquinas, writeups, experimentos, herramientas,
     notas y pequeños descubrimientos que voy encontrando durante
     el camino.
   </p>
 
-  <p>
+  <p data-i18n="home.about.2">
     La idea no es tener todas las respuestas, sino dejar un registro
     de cómo llegué a ellas.
   </p>
@@ -119,7 +152,7 @@
 <!-- Writeups -->
 <section class="card">
 
-  <h2>Últimos writeups</h2>
+  <h2 data-i18n="home.latest">Últimos writeups</h2>
 
   <article class="post">
 
@@ -186,7 +219,7 @@
 
 
   <p>
-    <a href="writeups.html">
+    <a href="writeups.html" data-i18n="home.view_all">
       → Ver todos los writeups
     </a>
   </p>
@@ -197,7 +230,7 @@
 <!-- What I use -->
 <section class="card">
 
-  <h2>En qué estoy trabajando</h2>
+  <h2 data-i18n="home.working.title">En qué estoy trabajando</h2>
 
   <p>
     Actualmente estoy centrado en aprender más sobre
@@ -244,7 +277,7 @@
 <!-- Contact -->
 <section id="links" class="card">
 
-  <h2>Contactos</h2>
+  <h2 data-i18n="home.contact">Contactos</h2>
 
   <p>
     Puedes encontrarme en:
@@ -311,5 +344,7 @@
 
   </footer>
 
+  <script src="nav.js"></script>
+  <script src="i18n.js"></script>
 </body>
 </html>

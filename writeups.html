@@ -30,20 +30,31 @@
 </div>
 
 <nav class="nav" aria-label="Navegación principal">
-  <a href="index.html" data-text="Inicio">Inicio</a>
+  <a href="index.html" data-text="Inicio" data-i18n="nav.home">Inicio</a>
 
   <a
     href="writeups.html"
     class="active"
     data-text="Writeups"
+    data-i18n="nav.writeups"
     aria-current="page"
   >
     Writeups
   </a>
 
-  <a href="about.html" data-text="whoami">whoami</a>
+  <a href="research.html" data-text="Research" data-i18n="nav.research">Research</a>
 
-  <a href="zerovault.html" data-text="zerovault">ZeroVault</a>
+  <a href="projects.html" data-text="Projects" data-i18n="nav.projects">Projects</a>
+
+  <a href="ai-automation.html" data-text="AI & Automation" data-i18n="nav.ai">AI & Automation</a>
+
+  <a href="about.html" data-text="whoami" data-i18n="nav.whoami">whoami</a>
+
+  <a href="zerovault.html" data-text="zerovault" data-i18n="nav.zerovault">ZeroVault</a>
+  <div class="language-switcher" aria-label="Language">
+    <button type="button" data-language="es" aria-pressed="false">ES</button>
+    <button type="button" data-language="en" aria-pressed="false">EN</button>
+  </div>
 </nav>
 
 
@@ -200,4 +211,9 @@
         <li>sql</li>
         <li>subida de archivos</li>
 
+      </ul>
+  <script src="nav.js"></script>
+  <script src="i18n.js"></script>
+</body>
+</html>
         

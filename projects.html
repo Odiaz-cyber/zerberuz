@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="icons/header.png" type="image/png" />
+  <title>Projects | zerberuz</title>
+  <link rel="stylesheet" href="styles-v2.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="scanlines"></div>
+  <header class="site-header">
+    <div class="profile">
+      <img src="profile.webp" alt="Foto de perfil de zerberuz" class="avatar" />
+      <h1 class="glitch small" data-text="zerberuz">zerberuz</h1>
+    </div>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="index.html" data-text="Inicio" data-i18n="nav.home">Inicio</a>
+      <a href="writeups.html" data-text="Writeups" data-i18n="nav.writeups">Writeups</a>
+      <a href="research.html" data-text="Research" data-i18n="nav.research">Research</a>
+      <a href="projects.html" class="active" data-text="Projects" data-i18n="nav.projects" aria-current="page">Projects</a>
+      <a href="ai-automation.html" data-text="AI & Automation" data-i18n="nav.ai">AI & Automation</a>
+      <a href="about.html" data-text="whoami" data-i18n="nav.whoami">whoami</a>
+      <a href="zerovault.html" data-text="zerovault" data-i18n="nav.zerovault">ZeroVault</a>
+      <div class="language-switcher" aria-label="Language">
+        <button type="button" data-language="es" aria-pressed="false">ES</button>
+        <button type="button" data-language="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">development · experiments · portfolio</p>
+      <h2 data-i18n="projects.title">Projects</h2>
+      <p data-i18n="projects.description">Espacio para presentar los proyectos actuales, su estado, objetivos técnicos y el progreso de cada desarrollo.</p>
+    </section>
+    <section class="card">
+      <h2 data-i18n="projects.current">Proyectos actuales</h2>
+      <div class="project-grid">
+        <article class="project-item">
+          <h3>Nuevo proyecto</h3>
+          <p>Descripción, tecnologías y objetivos del proyecto.</p>
+          <span class="status">en desarrollo</span>
+        </article>
+        <article class="project-item">
+          <h3>Próximo proyecto</h3>
+          <p>Contenido preparado para documentar futuros desarrollos.</p>
+          <span class="status">planificación</span>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© 2025 zerberuz · Is hard but not impossible</p>
+  </footer>
+  <script src="nav.js"></script>
+  <script src="i18n.js"></script>
+</body>
+</html>
