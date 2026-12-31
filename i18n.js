@@ -1,6 +1,10 @@
 (() => {
   const storageKey = "zerberuz-language";
   const supported = ["es", "en"];
+  const scriptUrl = document.currentScript?.src;
+  const translationsUrl = scriptUrl
+    ? new URL("translations/", scriptUrl)
+    : new URL("translations/", window.location.href);
 
   function getSavedLanguage() {
     const saved = localStorage.getItem(storageKey);
@@ -10,7 +14,7 @@
 
   async function loadTranslations(language) {
     try {
-      const response = await fetch(`translations/${language}.json`);
+      const response = await fetch(new URL(`${language}.json`, translationsUrl));
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return await response.json();
     } catch (error) {
